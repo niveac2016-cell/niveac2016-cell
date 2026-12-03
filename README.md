@@ -7,8 +7,8 @@ Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi
 ## 🎓 Formação
 
 - **Bacharelado em Estatística**
-- **Pós-graduação em Ciência de Dados** (Gran Faculdade, conclusão em 2027)
-- **Pós-graduação em Desenvolvimento Fullstack** (Gran Faculdade, conclusão em 2027)
+- **Pós-graduação em Ciência de Dados** (Gran Faculdade, conclusão em dezembro 2026)
+- **Pós-graduação em Desenvolvimento Fullstack** (Gran Faculdade, conclusão em dezembro em 2026)
 - **Especialização em Gestão de Vendas**
 - **Certificado Google**
 
