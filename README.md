@@ -1,6 +1,6 @@
 # Olá, eu sou a Nivea 👋
 
-**Estatística | Dados, Ciência de Dados & Segurança Cibernética** | Brasília, DF
+**Estatística | Dados, Ciência de Dados & Segurança Cibernética** | Brasília, DF( Interesse em Vagas Remotas)
 
 Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi aí que descobri o que mais gosto: transformar números em decisões — e agora também em **proteção e prevenção de riscos**. Hoje uno minha base em **Estatística** com **Python, SQL, Machine Learning e Segurança Cibernética** para resolver problemas reais de negócio, detectar anomalias e fortalecer ambientes digitais.
 
