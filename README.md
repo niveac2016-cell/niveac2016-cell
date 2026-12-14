@@ -1,18 +1,21 @@
 # Olá, eu sou a Nivea 👋
 
-**Estatística em transição para a área de Dados** | Brasília, DF
+**Estatística | Dados, Ciência de Dados & Segurança Cibernética** | Brasília, DF
 
-Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi aí que descobri o que mais gosto: transformar números em decisões. Hoje uno a base em Estatística com Python, SQL e Machine Learning para resolver problemas reais de negócio.
+Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi aí que descobri o que mais gosto: transformar números em decisões — e agora também em **proteção e prevenção de riscos**. Hoje uno minha base em **Estatística** com **Python, SQL, Machine Learning e Segurança Cibernética** para resolver problemas reais de negócio, detectar anomalias e fortalecer ambientes digitais.
+
+## 🎯 Áreas de Interesse
+**Analista de Dados** • **Cientista de Dados Júnior** • **Analista SOC / Defesa Cibernética** • **Prevenção a Fraudes** • **GRC (Governança, Riscos e Conformidade)**
 
 ## 🎓 Formação
 
 - **Bacharelado em Estatística**
 - **Pós-graduação em Ciência de Dados** (Gran Faculdade, conclusão em dezembro 2026)
-- **Pós-graduação em Desenvolvimento Fullstack** (Gran Faculdade, conclusão em dezembro em 2026)
+- **Pós-graduação em Desenvolvimento Fullstack** (Gran Faculdade, conclusão em dezembro 2026)
 - **Especialização em Gestão de Vendas**
-- **Certificado Google**
+- **Certificações Google** (incluindo formação em **Segurança Cibernética** em andamento)
 
-## 🛠️ Ferramentas
+## 🛠️ Ferramentas & Competências
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
@@ -23,11 +26,13 @@ Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
+**Dados & Segurança:** Análise Exploratória, Modelagem Preditiva, Detecção de Fraudes e Anomalias, Fundamentos de Redes, Linux, Monitoramento de Logs (SOC), Gestão de Riscos, Tríade CIA e Framework NIST.
+
 ## 📊 Projetos em destaque
 
 ### 🔍 [Detecção de Fraude em Transações Financeiras](https://github.com/niveac2016-cell/Detec-o-de-Fraude-em-Transa-es-Financeiras)
-Modelo preditivo que classifica transações como fraudulentas ou legítimas. Inclui análise exploratória, tratamento de classes desbalanceadas e avaliação com Precision, Recall, F1 e ROC-AUC.
-`Python` `Pandas` `scikit-learn` `Machine Learning`
+Modelo preditivo que classifica transações como fraudulentas ou legítimas — unindo Ciência de Dados e Prevenção a Fraudes/Riscos. Inclui análise exploratória, tratamento de classes desbalanceadas e avaliação com Precision, Recall, F1 e ROC-AUC.
+`Python` `Pandas` `scikit-learn` `Machine Learning` `Prevenção a Fraudes`
 
 ### 📈 [Dashboard de Vendas](https://github.com/niveac2016-cell/dashboard-html)
 Painel de inteligência comercial para o mercado de veículos de luxo, com os principais KPIs de vendas para apoiar decisões da diretoria.
@@ -35,14 +40,14 @@ Painel de inteligência comercial para o mercado de veículos de luxo, com os pr
 
 ## 💡 O que eu trago
 
-- **Visão de negócio:** 10 anos lidando com metas e resultados de vendas
-- **Base estatística sólida:** inferência, modelagem e interpretação de dados
-- **Comunicação:** traduzo análises técnicas em decisões claras
-- **Visão de ponta a ponta:** com a pós em Fullstack, além de analisar os dados, construo a aplicação que entrega a análise, como dashboards web
+- **Visão de negócio e GRC:** 10 anos lidando com metas, indicadores, conformidade de processos e tomada de decisão
+- **Base estatística sólida:** inferência, modelagem, detecção de anomalias e interpretação crítica de dados
+- **Olhar de defesa e prevenção:** capacidade investigativa para analisar padrões suspeitos, riscos e vulnerabilidades
+- **Comunicação clara:** traduzo análises técnicas e riscos em recomendações práticas para áreas técnicas e executivas
+- **Visão de ponta a ponta:** com a pós em Fullstack, além de analisar os dados, entendo e construo aplicações web que entregam a solução
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/nivea-polaro-4631bb403)
-www.linkedin.com/in/nivea-polaro-4631bb403
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nivea-polaro-4631bb403)
 
-Aberta a oportunidades como **Analista de Dados** ou **Cientista de Dados Júnior**.
+Aberta a oportunidades como **Analista de Dados**, **Cientista de Dados Júnior**, **Analista SOC / Defesa Cibernética**, **Prevenção a Fraudes** ou **GRC (Governança, Riscos e Conformidade)**.
