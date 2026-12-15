@@ -1,6 +1,6 @@
 # Olá, eu sou a Nivea 👋
 
-**Estatística | Dados, Ciência de Dados & Segurança Cibernética** | Brasília, DF( Interesse em Vagas Remotas)
+**Estatística | Dados, Ciência de Dados, Fullstack ,IA & Segurança Cibernética** | Brasília, DF( Interesse em Vagas Remotas)
 
 Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi aí que descobri o que mais gosto: transformar números em decisões — e agora também em **proteção e prevenção de riscos**. Hoje uno minha base em **Estatística** com **Python, SQL, Machine Learning e Segurança Cibernética** para resolver problemas reais de negócio, detectar anomalias e fortalecer ambientes digitais.
 
@@ -13,7 +13,7 @@ Passei 10 anos em vendas trabalhando com metas, indicadores e relatórios, e foi
 - **Pós-graduação em Ciência de Dados** (Gran Faculdade, conclusão em dezembro 2026)
 - **Pós-graduação em Desenvolvimento Fullstack** (Gran Faculdade, conclusão em dezembro 2026)
 - **Especialização em Gestão de Vendas**
-- **Certificações Google** (incluindo formação em **Segurança Cibernética** em andamento)
+- **Certificações Google** (IA, Análise de Dados,incluindo formação em **Segurança Cibernética** em andamento)
 
 ## 🛠️ Ferramentas & Competências
 
